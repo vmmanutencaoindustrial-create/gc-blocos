@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" role="img" aria-label="GC Blocos de Concreto">
+  <defs>
+    <linearGradient id="blockGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5B82E"/>
+      <stop offset="100%" stop-color="#E89B0A"/>
+    </linearGradient>
+    <linearGradient id="blockTopGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFD45A"/>
+      <stop offset="100%" stop-color="#F5B82E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ÍCONE: Bloco de concreto vazado em isometria -->
+  <g transform="translate(10,20)">
+    <!-- Face frontal -->
+    <polygon points="0,40 80,40 80,140 0,140" fill="url(#blockGrad)"/>
+    <!-- Topo isométrico -->
+    <polygon points="0,40 30,10 110,10 80,40" fill="url(#blockTopGrad)"/>
+    <!-- Lateral direita -->
+    <polygon points="80,40 110,10 110,110 80,140" fill="#C68208"/>
+    <!-- Vazios da face frontal (2 furos retangulares típicos) -->
+    <rect x="10" y="55" width="25" height="70" fill="#1A1A1A"/>
+    <rect x="45" y="55" width="25" height="70" fill="#1A1A1A"/>
+    <!-- Vazios do topo (em perspectiva) -->
+    <polygon points="10,55 35,30 60,30 35,55" fill="#1A1A1A"/>
+    <polygon points="45,55 70,30 95,30 70,55" fill="#1A1A1A"/>
+    <!-- Linha de profundidade nos vazios (sombra interna) -->
+    <polygon points="35,55 60,30 60,38 35,63" fill="#0A0A0A"/>
+    <polygon points="70,55 95,30 95,38 70,63" fill="#0A0A0A"/>
+  </g>
+
+  <!-- LOGOTIPO -->
+  <g transform="translate(150,0)">
+    <!-- GC -->
+    <text x="0" y="100" font-family="Impact, 'Bebas Neue', 'Arial Black', sans-serif" font-size="110" font-weight="900" fill="#1A1A1A" letter-spacing="-2">GC</text>
+    <!-- Linha amarela de destaque -->
+    <rect x="2" y="108" width="155" height="6" fill="#F5B82E"/>
+    <!-- Tagline -->
+    <text x="2" y="138" font-family="'Arial Black', Impact, sans-serif" font-size="18" font-weight="800" fill="#1A1A1A" letter-spacing="3">BLOCOS DE CONCRETO</text>
+    <!-- Subtagline -->
+    <text x="2" y="158" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#666666" letter-spacing="2">OSASCO • SP</text>
+  </g>
+</svg>
